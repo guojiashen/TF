@@ -1,0 +1,27 @@
+
+
+====================================================================================================
+2026-07-14 17:07:37
+C:\Users\26552\AppData\Local\Programs\Python\Python312\python.exe E:\FlowField_TrajImpute\compares\trajectory_first_batch_baselines\run_pchip.py --train_masked_pkl E:\FlowField_TrajImpute\Data\SDD_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_train_data.pkl --val_masked_pkl E:\FlowField_TrajImpute\Data\SDD_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_val_data.pkl --test_masked_pkl E:\FlowField_TrajImpute\Data\SDD_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_test_data.pkl --out_dir E:\FlowField_TrajImpute\compares\first_batch_results\sdd_mid5\pchip\seed_42 --seq_len 25 --pred_start 10 --pred_end 14 --seed 42
+[34m
+████████ ██ ██�    ██� ██████�       ██████� ██████� ██████  ██ ██████� ██████�     ████�  ██
+   ██    ██ ████  ████ ██            ██      ██      ██   ██ ██ ██      ██         ██   ██ ██
+   ██    ██ ██ ████ ██ ████�   ████� ██████� ████�   ██████  ██ ████�   ██████�    ██████� ██
+   ██    ██ ██  ██  ██ ██                 ██ ██      ██   ██ ██ ██           ██    ██   ██ ██
+   ██    ██ ██      ██ ██████�       ██████� ██████� ██   ██ ██ ██████� ██████� ██ ██   ██ ██   
+ai4ts v0.0.3 - building AI for unified time-series analysis, https://time-series.ai [0m
+
+Completed PCHIP: E:\FlowField_TrajImpute\compares\first_batch_results\sdd_mid5\pchip\seed_42
+test_mse: 6.626615500584958e-06
+test_mae: 0.0012367506219693126
+test_rmse: 0.0025742213386935006
+test_ade: 0.001993843927700212
+test_fde: 0.0015300268731926667
+loss_diff: 3.2712379415475204e-06
+loss_total: 0.0006253290502793961
+
+
+====================================================================================================
+2026-07-15 16:31:12
+C:\Users\26552\AppData\Local\Programs\Python\Python312\python.exe E:\FlowField_TrajImpute\compares\trajectory_first_batch_baselines\run_pchip.py --train_masked_pkl E:\FlowField_TrajImpute\Data\SDD_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_train_data.pkl --val_masked_pkl E:\FlowField_TrajImpute\Data\SDD_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_val_data.pkl --test_masked_pkl E:\FlowField_TrajImpute\Data\SDD_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_test_data.pkl --out_dir E:\FlowField_TrajImpute\compares\first_batch_results\sdd_mid5\pchip\seed_42 --seq_len 25 --pred_start 10 --pred_end 14 --seed 42
+[SKIP] completed: E:\FlowField_TrajImpute\compares\first_batch_results\sdd_mid5\pchip\seed_42

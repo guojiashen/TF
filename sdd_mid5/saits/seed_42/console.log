@@ -1,0 +1,229 @@
+
+
+====================================================================================================
+2026-07-14 17:13:48
+C:\Users\26552\AppData\Local\Programs\Python\Python312\python.exe E:\FlowField_TrajImpute\compares\trajectory_first_batch_baselines\run_saits.py --train_masked_pkl E:\FlowField_TrajImpute\Data\SDD_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_train_data.pkl --val_masked_pkl E:\FlowField_TrajImpute\Data\SDD_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_val_data.pkl --test_masked_pkl E:\FlowField_TrajImpute\Data\SDD_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_test_data.pkl --out_dir E:\FlowField_TrajImpute\compares\first_batch_results\sdd_mid5\saits\seed_42 --seq_len 25 --pred_start 10 --pred_end 14 --seed 42 --epochs 200 --patience 30 --batch_size 32 --lr 0.001 --weight_decay 0.0 --device auto --num_workers 0 --torch_num_threads 1 --resume
+2026-07-14 17:14:05 [WARNING]: \u203c\ufe0f saving_path not given. Model files and tensorboard file will not be saved.
+[34m
+████████ ██ ██�    ██� ██████�       ██████� ██████� ██████  ██ ██████� ██████�     ████�  ██
+   ██    ██ ████  ████ ██            ██      ██      ██   ██ ██ ██      ██         ██   ██ ██
+   ██    ██ ██ ████ ██ ████�   ████� ██████� ████�   ██████  ██ ████�   ██████�    ██████� ██
+   ██    ██ ██  ██  ██ ██                 ██ ██      ██   ██ ██ ██           ██    ██   ██ ██
+   ██    ██ ██      ██ ██████�       ██████� ██████� ██   ██ ██ ██████� ██████� ██ ██   ██ ██   
+ai4ts v0.0.3 - building AI for unified time-series analysis, https://time-series.ai [0m
+
+SAITS official PyPOTS model on cuda:0; params={'total': 133826, 'trainable': 133826}
+[SAITS] 001/200 train=0.094617384 val=0.00049994225 best=0.00049994225@1 patience=30
+[SAITS] 002/200 train=0.052990778 val=0.00058926226 best=0.00049994225@1 patience=29
+[SAITS] 003/200 train=0.047474323 val=0.00039941078 best=0.00039941078@3 patience=30
+[SAITS] 004/200 train=0.044855874 val=0.00035089538 best=0.00035089538@4 patience=30
+[SAITS] 005/200 train=0.043060604 val=0.00051900095 best=0.00035089538@4 patience=29
+[SAITS] 006/200 train=0.041651247 val=0.0007382545 best=0.00035089538@4 patience=28
+[SAITS] 007/200 train=0.040963695 val=0.0004593551 best=0.00035089538@4 patience=27
+[SAITS] 008/200 train=0.040214961 val=0.00045602237 best=0.00035089538@4 patience=26
+[SAITS] 009/200 train=0.039592506 val=0.00025598732 best=0.00025598732@9 patience=30
+[SAITS] 010/200 train=0.03897495 val=0.00020371728 best=0.00020371728@10 patience=30
+[SAITS] 011/200 train=0.038274467 val=0.00039840177 best=0.00020371728@10 patience=29
+[SAITS] 012/200 train=0.038127883 val=0.00045591952 best=0.00020371728@10 patience=28
+[SAITS] 013/200 train=0.03759269 val=0.0002057753 best=0.00020371728@10 patience=27
+[SAITS] 014/200 train=0.037189089 val=0.0002537748 best=0.00020371728@10 patience=26
+[SAITS] 015/200 train=0.037157343 val=0.00030545454 best=0.00020371728@10 patience=25
+[SAITS] 016/200 train=0.036748496 val=0.00047854174 best=0.00020371728@10 patience=24
+[SAITS] 017/200 train=0.036409066 val=0.00054864979 best=0.00020371728@10 patience=23
+[SAITS] 018/200 train=0.036170093 val=0.00039645241 best=0.00020371728@10 patience=22
+[SAITS] 019/200 train=0.035981672 val=0.00033409905 best=0.00020371728@10 patience=21
+[SAITS] 020/200 train=0.035596818 val=0.00018225146 best=0.00018225146@20 patience=30
+[SAITS] 021/200 train=0.035416604 val=0.0003530712 best=0.00018225146@20 patience=29
+[SAITS] 022/200 train=0.035419121 val=0.00011247447 best=0.00011247447@22 patience=30
+[SAITS] 023/200 train=0.034856858 val=0.00011513679 best=0.00011247447@22 patience=29
+[SAITS] 024/200 train=0.034816075 val=0.00012147165 best=0.00011247447@22 patience=28
+[SAITS] 025/200 train=0.034630852 val=0.0002225331 best=0.00011247447@22 patience=27
+[SAITS] 026/200 train=0.03438765 val=0.00015495332 best=0.00011247447@22 patience=26
+[SAITS] 027/200 train=0.034377415 val=0.00028671511 best=0.00011247447@22 patience=25
+[SAITS] 028/200 train=0.034126 val=0.00023689871 best=0.00011247447@22 patience=24
+[SAITS] 029/200 train=0.034212363 val=0.00025171447 best=0.00011247447@22 patience=23
+[SAITS] 030/200 train=0.033989179 val=0.0001026933 best=0.0001026933@30 patience=30
+[SAITS] 031/200 train=0.033770362 val=0.00010395683 best=0.0001026933@30 patience=29
+[SAITS] 032/200 train=0.033720177 val=0.00020767345 best=0.0001026933@30 patience=28
+[SAITS] 033/200 train=0.033629476 val=0.00017037488 best=0.0001026933@30 patience=27
+[SAITS] 034/200 train=0.033714428 val=0.00011348709 best=0.0001026933@30 patience=26
+[SAITS] 035/200 train=0.033306292 val=0.00017469552 best=0.0001026933@30 patience=25
+[SAITS] 036/200 train=0.033151367 val=0.00043574097 best=0.0001026933@30 patience=24
+[SAITS] 037/200 train=0.033249692 val=8.7081577e-05 best=8.7081577e-05@37 patience=30
+[SAITS] 038/200 train=0.033028093 val=0.00013442939 best=8.7081577e-05@37 patience=29
+[SAITS] 039/200 train=0.032896883 val=0.00011269087 best=8.7081577e-05@37 patience=28
+[SAITS] 040/200 train=0.032889637 val=0.00018746158 best=8.7081577e-05@37 patience=27
+[SAITS] 041/200 train=0.032720273 val=0.00010652695 best=8.7081577e-05@37 patience=26
+[SAITS] 042/200 train=0.032640439 val=0.0001027255 best=8.7081577e-05@37 patience=25
+[SAITS] 043/200 train=0.032674558 val=0.00011543299 best=8.7081577e-05@37 patience=24
+[SAITS] 044/200 train=0.032523049 val=0.00012553218 best=8.7081577e-05@37 patience=23
+[SAITS] 045/200 train=0.032469894 val=0.00019770646 best=8.7081577e-05@37 patience=22
+[SAITS] 046/200 train=0.032278817 val=0.00035859353 best=8.7081577e-05@37 patience=21
+[SAITS] 047/200 train=0.032573248 val=9.5309442e-05 best=8.7081577e-05@37 patience=20
+[SAITS] 048/200 train=0.032284783 val=7.8339177e-05 best=7.8339177e-05@48 patience=30
+[SAITS] 049/200 train=0.032147827 val=0.00010678721 best=7.8339177e-05@48 patience=29
+[SAITS] 050/200 train=0.03208625 val=0.00013631317 best=7.8339177e-05@48 patience=28
+[SAITS] 051/200 train=0.032076688 val=0.000140527 best=7.8339177e-05@48 patience=27
+[SAITS] 052/200 train=0.031861315 val=5.4487662e-05 best=5.4487662e-05@52 patience=30
+[SAITS] 053/200 train=0.031851199 val=0.00010849179 best=5.4487662e-05@52 patience=29
+[SAITS] 054/200 train=0.031671214 val=5.0662158e-05 best=5.0662158e-05@54 patience=30
+[SAITS] 055/200 train=0.031563311 val=0.00010787154 best=5.0662158e-05@54 patience=29
+[SAITS] 056/200 train=0.031595539 val=0.00010600547 best=5.0662158e-05@54 patience=28
+[SAITS] 057/200 train=0.031412729 val=6.8804878e-05 best=5.0662158e-05@54 patience=27
+[SAITS] 058/200 train=0.031322321 val=0.0001756369 best=5.0662158e-05@54 patience=26
+[SAITS] 059/200 train=0.031425154 val=8.267912e-05 best=5.0662158e-05@54 patience=25
+[SAITS] 060/200 train=0.031271362 val=7.4472987e-05 best=5.0662158e-05@54 patience=24
+[SAITS] 061/200 train=0.031178771 val=0.00010265007 best=5.0662158e-05@54 patience=23
+[SAITS] 062/200 train=0.031062271 val=7.7564318e-05 best=5.0662158e-05@54 patience=22
+[SAITS] 063/200 train=0.031077306 val=6.2849685e-05 best=5.0662158e-05@54 patience=21
+[SAITS] 064/200 train=0.030905697 val=6.1738636e-05 best=5.0662158e-05@54 patience=20
+[SAITS] 065/200 train=0.030890162 val=0.00010902117 best=5.0662158e-05@54 patience=19
+[SAITS] 066/200 train=0.030849887 val=9.9865092e-05 best=5.0662158e-05@54 patience=18
+[SAITS] 067/200 train=0.030852474 val=4.7829868e-05 best=4.7829868e-05@67 patience=30
+[SAITS] 068/200 train=0.030817354 val=3.5494826e-05 best=3.5494826e-05@68 patience=30
+[SAITS] 069/200 train=0.0306722 val=7.7386701e-05 best=3.5494826e-05@68 patience=29
+[SAITS] 070/200 train=0.030726561 val=3.8732671e-05 best=3.5494826e-05@68 patience=28
+[SAITS] 071/200 train=0.030657361 val=5.5413775e-05 best=3.5494826e-05@68 patience=27
+[SAITS] 072/200 train=0.030549148 val=3.5745229e-05 best=3.5494826e-05@68 patience=26
+[SAITS] 073/200 train=0.030455065 val=4.0434101e-05 best=3.5494826e-05@68 patience=25
+[SAITS] 074/200 train=0.030476953 val=7.8620598e-05 best=3.5494826e-05@68 patience=24
+[SAITS] 075/200 train=0.030531393 val=8.3658441e-05 best=3.5494826e-05@68 patience=23
+[SAITS] 076/200 train=0.030362011 val=7.3540074e-05 best=3.5494826e-05@68 patience=22
+[SAITS] 077/200 train=0.030246967 val=4.3618962e-05 best=3.5494826e-05@68 patience=21
+[SAITS] 078/200 train=0.030436405 val=5.1344239e-05 best=3.5494826e-05@68 patience=20
+[SAITS] 079/200 train=0.030230632 val=4.4036938e-05 best=3.5494826e-05@68 patience=19
+[SAITS] 080/200 train=0.030278734 val=0.00013039216 best=3.5494826e-05@68 patience=18
+[SAITS] 081/200 train=0.030348755 val=5.616547e-05 best=3.5494826e-05@68 patience=17
+[SAITS] 082/200 train=0.030192908 val=6.8123276e-05 best=3.5494826e-05@68 patience=16
+[SAITS] 083/200 train=0.030213021 val=3.4774496e-05 best=3.4774496e-05@83 patience=30
+[SAITS] 084/200 train=0.030125419 val=8.0574937e-05 best=3.4774496e-05@83 patience=29
+[SAITS] 085/200 train=0.030258761 val=8.7619939e-05 best=3.4774496e-05@83 patience=28
+[SAITS] 086/200 train=0.030010991 val=6.8318508e-05 best=3.4774496e-05@83 patience=27
+[SAITS] 087/200 train=0.030145378 val=0.00022901618 best=3.4774496e-05@83 patience=26
+[SAITS] 088/200 train=0.030239317 val=3.6117098e-05 best=3.4774496e-05@83 patience=25
+[SAITS] 089/200 train=0.02993958 val=8.5473505e-05 best=3.4774496e-05@83 patience=24
+[SAITS] 090/200 train=0.029924643 val=9.0461789e-05 best=3.4774496e-05@83 patience=23
+[SAITS] 091/200 train=0.029881669 val=4.816503e-05 best=3.4774496e-05@83 patience=22
+[SAITS] 092/200 train=0.029922234 val=3.9804398e-05 best=3.4774496e-05@83 patience=21
+[SAITS] 093/200 train=0.029870831 val=7.0529767e-05 best=3.4774496e-05@83 patience=20
+[SAITS] 094/200 train=0.029890188 val=3.9352581e-05 best=3.4774496e-05@83 patience=19
+[SAITS] 095/200 train=0.029759184 val=3.5822579e-05 best=3.4774496e-05@83 patience=18
+[SAITS] 096/200 train=0.029706858 val=4.5628742e-05 best=3.4774496e-05@83 patience=17
+[SAITS] 097/200 train=0.029834603 val=4.4802443e-05 best=3.4774496e-05@83 patience=16
+[SAITS] 098/200 train=0.029721547 val=3.4541715e-05 best=3.4541715e-05@98 patience=30
+[SAITS] 099/200 train=0.029717372 val=9.1257185e-05 best=3.4541715e-05@98 patience=29
+[SAITS] 100/200 train=0.029679812 val=2.3412195e-05 best=2.3412195e-05@100 patience=30
+[SAITS] 101/200 train=0.029670276 val=6.31913e-05 best=2.3412195e-05@100 patience=29
+[SAITS] 102/200 train=0.029613655 val=0.00016980929 best=2.3412195e-05@100 patience=28
+[SAITS] 103/200 train=0.029637228 val=4.4382547e-05 best=2.3412195e-05@100 patience=27
+[SAITS] 104/200 train=0.029600961 val=1.8202314e-05 best=1.8202314e-05@104 patience=30
+[SAITS] 105/200 train=0.029536104 val=2.6966639e-05 best=1.8202314e-05@104 patience=29
+[SAITS] 106/200 train=0.029537874 val=2.1360296e-05 best=1.8202314e-05@104 patience=28
+[SAITS] 107/200 train=0.02946338 val=4.0653397e-05 best=1.8202314e-05@104 patience=27
+[SAITS] 108/200 train=0.029499996 val=3.5640331e-05 best=1.8202314e-05@104 patience=26
+[SAITS] 109/200 train=0.029538795 val=4.473434e-05 best=1.8202314e-05@104 patience=25
+[SAITS] 110/200 train=0.029503278 val=3.6514113e-05 best=1.8202314e-05@104 patience=24
+[SAITS] 111/200 train=0.029278124 val=2.440906e-05 best=1.8202314e-05@104 patience=23
+[SAITS] 112/200 train=0.029404939 val=3.6685129e-05 best=1.8202314e-05@104 patience=22
+[SAITS] 113/200 train=0.029368197 val=2.6872835e-05 best=1.8202314e-05@104 patience=21
+[SAITS] 114/200 train=0.029383656 val=3.030687e-05 best=1.8202314e-05@104 patience=20
+[SAITS] 115/200 train=0.029312468 val=2.7317553e-05 best=1.8202314e-05@104 patience=19
+[SAITS] 116/200 train=0.02928348 val=3.3367609e-05 best=1.8202314e-05@104 patience=18
+[SAITS] 117/200 train=0.029217423 val=6.8783471e-05 best=1.8202314e-05@104 patience=17
+[SAITS] 118/200 train=0.029287031 val=4.2017012e-05 best=1.8202314e-05@104 patience=16
+[SAITS] 119/200 train=0.029238906 val=2.1468732e-05 best=1.8202314e-05@104 patience=15
+[SAITS] 120/200 train=0.029337184 val=3.1888448e-05 best=1.8202314e-05@104 patience=14
+[SAITS] 121/200 train=0.029250069 val=4.3532469e-05 best=1.8202314e-05@104 patience=13
+[SAITS] 122/200 train=0.029119465 val=5.7263398e-05 best=1.8202314e-05@104 patience=12
+[SAITS] 123/200 train=0.029122441 val=4.0435766e-05 best=1.8202314e-05@104 patience=11
+[SAITS] 124/200 train=0.029170835 val=5.4808505e-05 best=1.8202314e-05@104 patience=10
+[SAITS] 125/200 train=0.029144652 val=3.6875079e-05 best=1.8202314e-05@104 patience=9
+[SAITS] 126/200 train=0.029087995 val=4.1410261e-05 best=1.8202314e-05@104 patience=8
+[SAITS] 127/200 train=0.029008646 val=3.2138995e-05 best=1.8202314e-05@104 patience=7
+[SAITS] 128/200 train=0.028982452 val=4.392444e-05 best=1.8202314e-05@104 patience=6
+[SAITS] 129/200 train=0.029013525 val=3.9129819e-05 best=1.8202314e-05@104 patience=5
+[SAITS] 130/200 train=0.02894896 val=1.79922e-05 best=1.79922e-05@130 patience=30
+[SAITS] 131/200 train=0.028966981 val=2.0075526e-05 best=1.79922e-05@130 patience=29
+[SAITS] 132/200 train=0.028987571 val=2.9023407e-05 best=1.79922e-05@130 patience=28
+[SAITS] 133/200 train=0.028850276 val=2.2288097e-05 best=1.79922e-05@130 patience=27
+[SAITS] 134/200 train=0.028949872 val=3.4545584e-05 best=1.79922e-05@130 patience=26
+[SAITS] 135/200 train=0.028940702 val=4.4734624e-05 best=1.79922e-05@130 patience=25
+[SAITS] 136/200 train=0.028897557 val=2.1676206e-05 best=1.79922e-05@130 patience=24
+[SAITS] 137/200 train=0.02880336 val=3.5530321e-05 best=1.79922e-05@130 patience=23
+[SAITS] 138/200 train=0.028922468 val=3.3118173e-05 best=1.79922e-05@130 patience=22
+[SAITS] 139/200 train=0.028916239 val=2.3904016e-05 best=1.79922e-05@130 patience=21
+[SAITS] 140/200 train=0.028829998 val=3.7408103e-05 best=1.79922e-05@130 patience=20
+[SAITS] 141/200 train=0.028759421 val=3.2692785e-05 best=1.79922e-05@130 patience=19
+[SAITS] 142/200 train=0.028906975 val=2.1016476e-05 best=1.79922e-05@130 patience=18
+[SAITS] 143/200 train=0.028674926 val=1.6649537e-05 best=1.6649537e-05@143 patience=30
+[SAITS] 144/200 train=0.028730334 val=4.4410774e-05 best=1.6649537e-05@143 patience=29
+[SAITS] 145/200 train=0.028765053 val=2.9225247e-05 best=1.6649537e-05@143 patience=28
+[SAITS] 146/200 train=0.028786861 val=2.4637232e-05 best=1.6649537e-05@143 patience=27
+[SAITS] 147/200 train=0.028708528 val=4.7270654e-05 best=1.6649537e-05@143 patience=26
+[SAITS] 148/200 train=0.028661268 val=1.8429303e-05 best=1.6649537e-05@143 patience=25
+[SAITS] 149/200 train=0.028580145 val=2.4178859e-05 best=1.6649537e-05@143 patience=24
+[SAITS] 150/200 train=0.028655149 val=1.4894548e-05 best=1.4894548e-05@150 patience=30
+[SAITS] 151/200 train=0.028676362 val=1.7883329e-05 best=1.4894548e-05@150 patience=29
+[SAITS] 152/200 train=0.028548259 val=1.9618047e-05 best=1.4894548e-05@150 patience=28
+[SAITS] 153/200 train=0.028582133 val=2.6270771e-05 best=1.4894548e-05@150 patience=27
+[SAITS] 154/200 train=0.028613543 val=3.8686154e-05 best=1.4894548e-05@150 patience=26
+[SAITS] 155/200 train=0.028604955 val=2.545782e-05 best=1.4894548e-05@150 patience=25
+[SAITS] 156/200 train=0.028579982 val=4.0495348e-05 best=1.4894548e-05@150 patience=24
+[SAITS] 157/200 train=0.028640465 val=2.6657574e-05 best=1.4894548e-05@150 patience=23
+[SAITS] 158/200 train=0.028483752 val=1.9623416e-05 best=1.4894548e-05@150 patience=22
+[SAITS] 159/200 train=0.028549583 val=1.976127e-05 best=1.4894548e-05@150 patience=21
+[SAITS] 160/200 train=0.028459295 val=4.6423447e-05 best=1.4894548e-05@150 patience=20
+[SAITS] 161/200 train=0.028580744 val=2.1948587e-05 best=1.4894548e-05@150 patience=19
+[SAITS] 162/200 train=0.028480148 val=1.482278e-05 best=1.482278e-05@162 patience=30
+[SAITS] 163/200 train=0.02844188 val=1.6360344e-05 best=1.482278e-05@162 patience=29
+[SAITS] 164/200 train=0.028454396 val=4.3601971e-05 best=1.482278e-05@162 patience=28
+[SAITS] 165/200 train=0.028396482 val=3.7139532e-05 best=1.482278e-05@162 patience=27
+[SAITS] 166/200 train=0.028408205 val=2.3941872e-05 best=1.482278e-05@162 patience=26
+[SAITS] 167/200 train=0.028383073 val=2.666857e-05 best=1.482278e-05@162 patience=25
+[SAITS] 168/200 train=0.028346008 val=2.8939121e-05 best=1.482278e-05@162 patience=24
+[SAITS] 169/200 train=0.028431673 val=3.6412241e-05 best=1.482278e-05@162 patience=23
+[SAITS] 170/200 train=0.028438348 val=4.5272061e-05 best=1.482278e-05@162 patience=22
+[SAITS] 171/200 train=0.028346388 val=2.2290624e-05 best=1.482278e-05@162 patience=21
+[SAITS] 172/200 train=0.028330083 val=2.7191091e-05 best=1.482278e-05@162 patience=20
+[SAITS] 173/200 train=0.028346486 val=2.7393087e-05 best=1.482278e-05@162 patience=19
+[SAITS] 174/200 train=0.028314667 val=2.1788592e-05 best=1.482278e-05@162 patience=18
+[SAITS] 175/200 train=0.028418266 val=1.7071482e-05 best=1.482278e-05@162 patience=17
+[SAITS] 176/200 train=0.028244471 val=4.864956e-05 best=1.482278e-05@162 patience=16
+[SAITS] 177/200 train=0.028281493 val=1.6070385e-05 best=1.482278e-05@162 patience=15
+[SAITS] 178/200 train=0.028300785 val=1.2587884e-05 best=1.2587884e-05@178 patience=30
+[SAITS] 179/200 train=0.028213053 val=1.4546114e-05 best=1.2587884e-05@178 patience=29
+[SAITS] 180/200 train=0.028307701 val=3.286929e-05 best=1.2587884e-05@178 patience=28
+[SAITS] 181/200 train=0.028214826 val=7.0029732e-05 best=1.2587884e-05@178 patience=27
+[SAITS] 182/200 train=0.028210479 val=2.3697038e-05 best=1.2587884e-05@178 patience=26
+[SAITS] 183/200 train=0.028223623 val=1.5200316e-05 best=1.2587884e-05@178 patience=25
+[SAITS] 184/200 train=0.028143508 val=2.8287727e-05 best=1.2587884e-05@178 patience=24
+[SAITS] 185/200 train=0.028207497 val=1.3680144e-05 best=1.2587884e-05@178 patience=23
+[SAITS] 186/200 train=0.028201679 val=1.6759398e-05 best=1.2587884e-05@178 patience=22
+[SAITS] 187/200 train=0.028048893 val=2.4004299e-05 best=1.2587884e-05@178 patience=21
+[SAITS] 188/200 train=0.028183272 val=2.4643937e-05 best=1.2587884e-05@178 patience=20
+[SAITS] 189/200 train=0.028096154 val=2.5761818e-05 best=1.2587884e-05@178 patience=19
+[SAITS] 190/200 train=0.028171592 val=3.6536759e-05 best=1.2587884e-05@178 patience=18
+[SAITS] 191/200 train=0.028118844 val=3.1822698e-05 best=1.2587884e-05@178 patience=17
+[SAITS] 192/200 train=0.028132051 val=1.9517221e-05 best=1.2587884e-05@178 patience=16
+[SAITS] 193/200 train=0.028031882 val=1.4654125e-05 best=1.2587884e-05@178 patience=15
+[SAITS] 194/200 train=0.027959254 val=1.2583465e-05 best=1.2587884e-05@178 patience=14
+[SAITS] 195/200 train=0.028047982 val=3.072547e-05 best=1.2587884e-05@178 patience=13
+[SAITS] 196/200 train=0.02805095 val=1.2532482e-05 best=1.2532482e-05@196 patience=30
+[SAITS] 197/200 train=0.028024088 val=5.5415242e-05 best=1.2532482e-05@196 patience=29
+[SAITS] 198/200 train=0.027994912 val=2.3312411e-05 best=1.2532482e-05@196 patience=28
+[SAITS] 199/200 train=0.027962604 val=2.6031494e-05 best=1.2532482e-05@196 patience=27
+[SAITS] 200/200 train=0.028014368 val=1.2590868e-05 best=1.2532482e-05@196 patience=26
+Completed SAITS: E:\FlowField_TrajImpute\compares\first_batch_results\sdd_mid5\saits\seed_42
+test_mse: 1.1572119460641058e-05
+test_mae: 0.0022033856431617756
+test_rmse: 0.003401781806736149
+test_ade: 0.003491269018735281
+test_fde: 0.002950474355963171
+loss_diff: 4.208636358163676e-06
+loss_total: 0.0011136858046773453
+
+
+====================================================================================================
+2026-07-15 16:31:14
+C:\Users\26552\AppData\Local\Programs\Python\Python312\python.exe E:\FlowField_TrajImpute\compares\trajectory_first_batch_baselines\run_saits.py --train_masked_pkl E:\FlowField_TrajImpute\Data\SDD_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_train_data.pkl --val_masked_pkl E:\FlowField_TrajImpute\Data\SDD_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_val_data.pkl --test_masked_pkl E:\FlowField_TrajImpute\Data\SDD_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_test_data.pkl --out_dir E:\FlowField_TrajImpute\compares\first_batch_results\sdd_mid5\saits\seed_42 --seq_len 25 --pred_start 10 --pred_end 14 --seed 42 --epochs 200 --patience 30 --batch_size 32 --lr 0.001 --weight_decay 0.0 --device auto --num_workers 0 --torch_num_threads 1 --resume
+[SKIP] completed: E:\FlowField_TrajImpute\compares\first_batch_results\sdd_mid5\saits\seed_42

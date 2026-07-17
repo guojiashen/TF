@@ -1,0 +1,23 @@
+{
+  "source": {
+    "path": "E:\\FlowField_TrajImpute\\Data\\ETH_UCY_Zara1\\Traj_mid5\\Norm_Masked_test_data.pkl",
+    "size_bytes": 477625,
+    "mtime": 1783232086.820225,
+    "sha256_first_last_1mb": "8b0ee20314fc8625779373b900ac0de1722552b849833ba1d3427c0bc384e907"
+  },
+  "num_samples": 132,
+  "skipped_samples": 0,
+  "shape_X": [
+    132,
+    25,
+    2
+  ],
+  "shape_X_ori": [
+    132,
+    25,
+    2
+  ],
+  "seq_len": 25,
+  "pred_start": 10,
+  "pred_end": 14
+}

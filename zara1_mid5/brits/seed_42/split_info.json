@@ -1,0 +1,15 @@
+{
+  "train_samples": 192,
+  "val_samples": 24,
+  "test_samples": 132,
+  "train_skipped": 0,
+  "val_skipped": 0,
+  "test_skipped": 0,
+  "shape": [
+    132,
+    25,
+    2
+  ],
+  "pred_start": 10,
+  "pred_end": 14
+}

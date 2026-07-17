@@ -1,0 +1,15 @@
+{
+  "python": "3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "executable": "C:\\Users\\26552\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "cwd": "E:\\FlowField_TrajImpute\\compares\\trajectory_first_batch_baselines",
+  "time_unix": 1784105923.1392763,
+  "numpy": "2.2.6",
+  "scipy": "1.16.1",
+  "torch": "2.5.1+cu121",
+  "pypots": "1.5",
+  "pandas": "2.3.2",
+  "cuda_available": true,
+  "cuda_version": "12.1",
+  "gpu_name": "NVIDIA GeForce GTX 1650"
+}
