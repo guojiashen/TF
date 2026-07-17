@@ -1,0 +1,72 @@
+
+
+====================================================================================================
+2026-07-14 11:48:22
+C:\Users\26552\AppData\Local\Programs\Python\Python312\python.exe E:\FlowField_TrajImpute\compares\trajectory_first_batch_baselines\run_brits.py --train_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_train_data.pkl --val_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_val_data.pkl --test_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_test_data.pkl --out_dir E:\FlowField_TrajImpute\compares\first_batch_results\indoor_mid5\brits\seed_42 --seq_len 25 --pred_start 10 --pred_end 14 --seed 42 --epochs 200 --patience 30 --batch_size 32 --lr 0.001 --weight_decay 0.0 --device auto --num_workers 0 --torch_num_threads 1 --resume
+2026-07-14 11:48:36 [WARNING]: \u203c\ufe0f saving_path not given. Model files and tensorboard file will not be saved.
+[34m
+████████ ██ ██�    ██� ██████�       ██████� ██████� ██████  ██ ██████� ██████�     ████�  ██
+   ██    ██ ████  ████ ██            ██      ██      ██   ██ ██ ██      ██         ██   ██ ██
+   ██    ██ ██ ████ ██ ████�   ████� ██████� ████�   ██████  ██ ████�   ██████�    ██████� ██
+   ██    ██ ██  ██  ██ ██                 ██ ██      ██   ██ ██ ██           ██    ██   ██ ██
+   ██    ██ ██      ██ ██████�       ██████� ██████� ██   ██ ██ ██████� ██████� ██ ██   ██ ██   
+ai4ts v0.0.3 - building AI for unified time-series analysis, https://time-series.ai [0m
+
+BRITS official PyPOTS model on cuda:0; params={'total': 36528, 'trainable': 36528}
+[BRITS] 001/200 train=0.8991403 val=0.14229372 best=0.14229372@1 patience=30
+[BRITS] 002/200 train=0.66077818 val=0.088850547 best=0.088850547@2 patience=30
+[BRITS] 003/200 train=0.62791091 val=0.07492185 best=0.07492185@3 patience=30
+[BRITS] 004/200 train=0.61654432 val=0.069881289 best=0.069881289@4 patience=30
+[BRITS] 005/200 train=0.61094099 val=0.069384583 best=0.069384583@5 patience=30
+[BRITS] 006/200 train=0.60726926 val=0.070498715 best=0.069384583@5 patience=29
+[BRITS] 007/200 train=0.6049967 val=0.065802572 best=0.065802572@7 patience=30
+[BRITS] 008/200 train=0.60290609 val=0.065431495 best=0.065431495@8 patience=30
+[BRITS] 009/200 train=0.60121391 val=0.064019544 best=0.064019544@9 patience=30
+[BRITS] 010/200 train=0.60004112 val=0.068636049 best=0.064019544@9 patience=29
+[BRITS] 011/200 train=0.59908841 val=0.062742604 best=0.062742604@11 patience=30
+[BRITS] 012/200 train=0.59827958 val=0.059154617 best=0.059154617@12 patience=30
+[BRITS] 013/200 train=0.59747551 val=0.060736221 best=0.059154617@12 patience=29
+[BRITS] 014/200 train=0.59642602 val=0.062902487 best=0.059154617@12 patience=28
+[BRITS] 015/200 train=0.59591159 val=0.063233157 best=0.059154617@12 patience=27
+[BRITS] 016/200 train=0.59551109 val=0.068021747 best=0.059154617@12 patience=26
+[BRITS] 017/200 train=0.59472703 val=0.067880549 best=0.059154617@12 patience=25
+[BRITS] 018/200 train=0.59430425 val=0.064954785 best=0.059154617@12 patience=24
+[BRITS] 019/200 train=0.59366797 val=0.06816475 best=0.059154617@12 patience=23
+[BRITS] 020/200 train=0.59329057 val=0.071421731 best=0.059154617@12 patience=22
+[BRITS] 021/200 train=0.59267371 val=0.074054908 best=0.059154617@12 patience=21
+[BRITS] 022/200 train=0.59223006 val=0.074485623 best=0.059154617@12 patience=20
+[BRITS] 023/200 train=0.59187237 val=0.073934457 best=0.059154617@12 patience=19
+[BRITS] 024/200 train=0.59136549 val=0.074924645 best=0.059154617@12 patience=18
+[BRITS] 025/200 train=0.59092447 val=0.080613195 best=0.059154617@12 patience=17
+[BRITS] 026/200 train=0.59063269 val=0.082575913 best=0.059154617@12 patience=16
+[BRITS] 027/200 train=0.59005794 val=0.080153126 best=0.059154617@12 patience=15
+[BRITS] 028/200 train=0.58982106 val=0.087508384 best=0.059154617@12 patience=14
+[BRITS] 029/200 train=0.58934972 val=0.096488305 best=0.059154617@12 patience=13
+[BRITS] 030/200 train=0.58896077 val=0.093810071 best=0.059154617@12 patience=12
+[BRITS] 031/200 train=0.58869631 val=0.095868635 best=0.059154617@12 patience=11
+[BRITS] 032/200 train=0.58832472 val=0.09357526 best=0.059154617@12 patience=10
+[BRITS] 033/200 train=0.58803219 val=0.10357236 best=0.059154617@12 patience=9
+[BRITS] 034/200 train=0.58767442 val=0.099943841 best=0.059154617@12 patience=8
+[BRITS] 035/200 train=0.58745115 val=0.10146593 best=0.059154617@12 patience=7
+[BRITS] 036/200 train=0.58716994 val=0.10855925 best=0.059154617@12 patience=6
+[BRITS] 037/200 train=0.58667689 val=0.11645338 best=0.059154617@12 patience=5
+[BRITS] 038/200 train=0.58647141 val=0.11718342 best=0.059154617@12 patience=4
+[BRITS] 039/200 train=0.58633686 val=0.12016069 best=0.059154617@12 patience=3
+[BRITS] 040/200 train=0.58587141 val=0.12969063 best=0.059154617@12 patience=2
+[BRITS] 041/200 train=0.58571736 val=0.12731552 best=0.059154617@12 patience=1
+[BRITS] 042/200 train=0.58546934 val=0.13036014 best=0.059154617@12 patience=0
+[BRITS] early stopping at epoch 42; best epoch 12
+Completed BRITS: E:\FlowField_TrajImpute\compares\first_batch_results\indoor_mid5\brits\seed_42
+test_mse: 0.05829827607078417
+test_mae: 0.16572109301299243
+test_rmse: 0.2414503594339511
+test_ade: 0.2690251005670446
+test_fde: 0.2727228736160797
+loss_diff: 0.01882953989977152
+loss_total: 0.14304177656725753
+
+
+====================================================================================================
+2026-07-15 10:19:03
+C:\Users\26552\AppData\Local\Programs\Python\Python312\python.exe E:\FlowField_TrajImpute\compares\trajectory_first_batch_baselines\run_brits.py --train_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_train_data.pkl --val_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_val_data.pkl --test_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_test_data.pkl --out_dir E:\FlowField_TrajImpute\compares\first_batch_results\indoor_mid5\brits\seed_42 --seq_len 25 --pred_start 10 --pred_end 14 --seed 42 --epochs 200 --patience 30 --batch_size 32 --lr 0.001 --weight_decay 0.0 --device auto --num_workers 0 --torch_num_threads 1 --resume
+[SKIP] completed: E:\FlowField_TrajImpute\compares\first_batch_results\indoor_mid5\brits\seed_42

@@ -1,0 +1,102 @@
+
+
+====================================================================================================
+2026-07-14 14:18:42
+C:\Users\26552\AppData\Local\Programs\Python\Python312\python.exe E:\FlowField_TrajImpute\compares\trajectory_first_batch_baselines\run_dlinear.py --train_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_train_data.pkl --val_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_val_data.pkl --test_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_test_data.pkl --out_dir E:\FlowField_TrajImpute\compares\first_batch_results\indoor_mid5\dlinear\seed_42 --seq_len 25 --pred_start 10 --pred_end 14 --seed 42 --epochs 200 --patience 30 --batch_size 32 --lr 0.001 --weight_decay 0.0 --device auto --num_workers 0 --torch_num_threads 1 --resume
+2026-07-14 14:18:54 [WARNING]: \u203c\ufe0f saving_path not given. Model files and tensorboard file will not be saved.
+[34m
+████████ ██ ██�    ██� ██████�       ██████� ██████� ██████  ██ ██████� ██████�     ████�  ██
+   ██    ██ ████  ████ ██            ██      ██      ██   ██ ██ ██      ██         ██   ██ ██
+   ██    ██ ██ ████ ██ ████�   ████� ██████� ████�   ██████  ██ ████�   ██████�    ██████� ██
+   ██    ██ ██  ██  ██ ██                 ██ ██      ██   ██ ██ ██           ██    ██   ██ ██
+   ██    ██ ██      ██ ██████�       ██████� ██████� ██   ██ ██ ██████� ██████� ██ ██   ██ ██   
+ai4ts v0.0.3 - building AI for unified time-series analysis, https://time-series.ai [0m
+
+DLinear official PyPOTS model on cuda:0; params={'total': 2600, 'trainable': 2600}
+[DLinear] 001/200 train=0.39474674 val=0.038836862 best=0.038836862@1 patience=30
+[DLinear] 002/200 train=0.17693209 val=0.028567992 best=0.028567992@2 patience=30
+[DLinear] 003/200 train=0.13242696 val=0.02610251 best=0.02610251@3 patience=30
+[DLinear] 004/200 train=0.11412052 val=0.024846926 best=0.024846926@4 patience=30
+[DLinear] 005/200 train=0.11053259 val=0.024433174 best=0.024433174@5 patience=30
+[DLinear] 006/200 train=0.10943206 val=0.024344976 best=0.024344976@6 patience=30
+[DLinear] 007/200 train=0.10879192 val=0.024323506 best=0.024323506@7 patience=30
+[DLinear] 008/200 train=0.10873385 val=0.024498644 best=0.024323506@7 patience=29
+[DLinear] 009/200 train=0.10860919 val=0.024515783 best=0.024323506@7 patience=28
+[DLinear] 010/200 train=0.10838842 val=0.024324026 best=0.024323506@7 patience=27
+[DLinear] 011/200 train=0.10833789 val=0.024366602 best=0.024323506@7 patience=26
+[DLinear] 012/200 train=0.10832588 val=0.024298326 best=0.024298326@12 patience=30
+[DLinear] 013/200 train=0.1082724 val=0.024408806 best=0.024298326@12 patience=29
+[DLinear] 014/200 train=0.10838061 val=0.024543095 best=0.024298326@12 patience=28
+[DLinear] 015/200 train=0.10840733 val=0.024586133 best=0.024298326@12 patience=27
+[DLinear] 016/200 train=0.1082741 val=0.024338455 best=0.024298326@12 patience=26
+[DLinear] 017/200 train=0.10824052 val=0.024551201 best=0.024298326@12 patience=25
+[DLinear] 018/200 train=0.10829662 val=0.024636336 best=0.024298326@12 patience=24
+[DLinear] 019/200 train=0.10824595 val=0.024454195 best=0.024298326@12 patience=23
+[DLinear] 020/200 train=0.10819095 val=0.024619924 best=0.024298326@12 patience=22
+[DLinear] 021/200 train=0.10822662 val=0.024511527 best=0.024298326@12 patience=21
+[DLinear] 022/200 train=0.10839804 val=0.02454191 best=0.024298326@12 patience=20
+[DLinear] 023/200 train=0.10812565 val=0.024500804 best=0.024298326@12 patience=19
+[DLinear] 024/200 train=0.10825907 val=0.024451036 best=0.024298326@12 patience=18
+[DLinear] 025/200 train=0.10828651 val=0.024400388 best=0.024298326@12 patience=17
+[DLinear] 026/200 train=0.10839298 val=0.024752647 best=0.024298326@12 patience=16
+[DLinear] 027/200 train=0.10813007 val=0.02450866 best=0.024298326@12 patience=15
+[DLinear] 028/200 train=0.1082151 val=0.024569649 best=0.024298326@12 patience=14
+[DLinear] 029/200 train=0.10833123 val=0.024472514 best=0.024298326@12 patience=13
+[DLinear] 030/200 train=0.10829529 val=0.024526426 best=0.024298326@12 patience=12
+[DLinear] 031/200 train=0.10816163 val=0.024457545 best=0.024298326@12 patience=11
+[DLinear] 032/200 train=0.10825129 val=0.024325668 best=0.024298326@12 patience=10
+[DLinear] 033/200 train=0.10820227 val=0.024601708 best=0.024298326@12 patience=9
+[DLinear] 034/200 train=0.10819607 val=0.024430719 best=0.024298326@12 patience=8
+[DLinear] 035/200 train=0.10813313 val=0.024472383 best=0.024298326@12 patience=7
+[DLinear] 036/200 train=0.10806758 val=0.024579772 best=0.024298326@12 patience=6
+[DLinear] 037/200 train=0.10830251 val=0.024449931 best=0.024298326@12 patience=5
+[DLinear] 038/200 train=0.10819499 val=0.024771426 best=0.024298326@12 patience=4
+[DLinear] 039/200 train=0.10819803 val=0.024408886 best=0.024298326@12 patience=3
+[DLinear] 040/200 train=0.10816317 val=0.02476673 best=0.024298326@12 patience=2
+[DLinear] 041/200 train=0.10822345 val=0.024460572 best=0.024298326@12 patience=1
+[DLinear] 042/200 train=0.10825866 val=0.024271249 best=0.024271249@42 patience=30
+[DLinear] 043/200 train=0.10811994 val=0.024517991 best=0.024271249@42 patience=29
+[DLinear] 044/200 train=0.10837104 val=0.024394303 best=0.024271249@42 patience=28
+[DLinear] 045/200 train=0.10817912 val=0.024437817 best=0.024271249@42 patience=27
+[DLinear] 046/200 train=0.10820969 val=0.024416984 best=0.024271249@42 patience=26
+[DLinear] 047/200 train=0.10826231 val=0.024619529 best=0.024271249@42 patience=25
+[DLinear] 048/200 train=0.10826244 val=0.024476424 best=0.024271249@42 patience=24
+[DLinear] 049/200 train=0.10817559 val=0.024611359 best=0.024271249@42 patience=23
+[DLinear] 050/200 train=0.10811273 val=0.024366151 best=0.024271249@42 patience=22
+[DLinear] 051/200 train=0.1080097 val=0.02456931 best=0.024271249@42 patience=21
+[DLinear] 052/200 train=0.10829359 val=0.024443489 best=0.024271249@42 patience=20
+[DLinear] 053/200 train=0.10819463 val=0.024492013 best=0.024271249@42 patience=19
+[DLinear] 054/200 train=0.1083243 val=0.024422741 best=0.024271249@42 patience=18
+[DLinear] 055/200 train=0.10824913 val=0.024310844 best=0.024271249@42 patience=17
+[DLinear] 056/200 train=0.10816811 val=0.024425715 best=0.024271249@42 patience=16
+[DLinear] 057/200 train=0.10824249 val=0.024659053 best=0.024271249@42 patience=15
+[DLinear] 058/200 train=0.10825297 val=0.024524097 best=0.024271249@42 patience=14
+[DLinear] 059/200 train=0.10816348 val=0.024871718 best=0.024271249@42 patience=13
+[DLinear] 060/200 train=0.10824331 val=0.024465014 best=0.024271249@42 patience=12
+[DLinear] 061/200 train=0.10826047 val=0.02444709 best=0.024271249@42 patience=11
+[DLinear] 062/200 train=0.10821038 val=0.024571489 best=0.024271249@42 patience=10
+[DLinear] 063/200 train=0.10832637 val=0.024545754 best=0.024271249@42 patience=9
+[DLinear] 064/200 train=0.10825616 val=0.024440695 best=0.024271249@42 patience=8
+[DLinear] 065/200 train=0.10828157 val=0.024656087 best=0.024271249@42 patience=7
+[DLinear] 066/200 train=0.10819861 val=0.024620164 best=0.024271249@42 patience=6
+[DLinear] 067/200 train=0.10823382 val=0.024552094 best=0.024271249@42 patience=5
+[DLinear] 068/200 train=0.10820103 val=0.024462563 best=0.024271249@42 patience=4
+[DLinear] 069/200 train=0.1081963 val=0.024534666 best=0.024271249@42 patience=3
+[DLinear] 070/200 train=0.1082632 val=0.024576295 best=0.024271249@42 patience=2
+[DLinear] 071/200 train=0.10823201 val=0.024643514 best=0.024271249@42 patience=1
+[DLinear] 072/200 train=0.10827131 val=0.024511361 best=0.024271249@42 patience=0
+[DLinear] early stopping at epoch 72; best epoch 42
+Completed DLinear: E:\FlowField_TrajImpute\compares\first_batch_results\indoor_mid5\dlinear\seed_42
+test_mse: 0.024615458150154566
+test_mae: 0.1088081635535955
+test_rmse: 0.15689314245738903
+test_ade: 0.17620882771799157
+test_fde: 0.13556086130078543
+loss_diff: 0.01379490398818955
+loss_total: 0.08039903032577128
+
+
+====================================================================================================
+2026-07-15 16:30:54
+C:\Users\26552\AppData\Local\Programs\Python\Python312\python.exe E:\FlowField_TrajImpute\compares\trajectory_first_batch_baselines\run_dlinear.py --train_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_train_data.pkl --val_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_val_data.pkl --test_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_test_data.pkl --out_dir E:\FlowField_TrajImpute\compares\first_batch_results\indoor_mid5\dlinear\seed_42 --seq_len 25 --pred_start 10 --pred_end 14 --seed 42 --epochs 200 --patience 30 --batch_size 32 --lr 0.001 --weight_decay 0.0 --device auto --num_workers 0 --torch_num_threads 1 --resume
+[SKIP] completed: E:\FlowField_TrajImpute\compares\first_batch_results\indoor_mid5\dlinear\seed_42

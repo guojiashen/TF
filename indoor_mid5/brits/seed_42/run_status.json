@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "official_implementation": "PyPOTS 1.5 pypots.imputation.brits",
+  "pypots_training_adapter": "official architecture/loss with fixed-block supervised X/X_ori dataset",
+  "max_epochs": 200,
+  "patience": 30,
+  "early_stopping": true,
+  "parameter_count_total": 36528,
+  "parameter_count_trainable": 36528,
+  "device": "cuda:0",
+  "inference_seconds": 27.48855209350586,
+  "inference_seconds_per_sample": 0.008793522742644229,
+  "best_epoch": 12,
+  "best_val_mse": 0.059154617239017875,
+  "epochs_ran": 42,
+  "early_stopped": true,
+  "resumed": false,
+  "training_elapsed_seconds": 8921.02833199501
+}

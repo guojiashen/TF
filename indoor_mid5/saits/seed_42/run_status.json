@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "official_implementation": "PyPOTS 1.5 pypots.imputation.saits",
+  "pypots_training_adapter": "official architecture/loss with fixed-block supervised X/X_ori dataset",
+  "max_epochs": 200,
+  "patience": 30,
+  "early_stopping": true,
+  "parameter_count_total": 133826,
+  "parameter_count_trainable": 133826,
+  "device": "cuda:0",
+  "inference_seconds": 1.2301223278045654,
+  "inference_seconds_per_sample": 0.00039351322066684755,
+  "best_epoch": 52,
+  "best_val_mse": 0.01394384329644393,
+  "epochs_ran": 82,
+  "early_stopped": true,
+  "resumed": false,
+  "training_elapsed_seconds": 1196.5850372314453
+}

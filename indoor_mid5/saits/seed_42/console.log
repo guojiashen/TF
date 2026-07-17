@@ -1,0 +1,112 @@
+
+
+====================================================================================================
+2026-07-14 11:28:06
+C:\Users\26552\AppData\Local\Programs\Python\Python312\python.exe E:\FlowField_TrajImpute\compares\trajectory_first_batch_baselines\run_saits.py --train_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_train_data.pkl --val_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_val_data.pkl --test_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_test_data.pkl --out_dir E:\FlowField_TrajImpute\compares\first_batch_results\indoor_mid5\saits\seed_42 --seq_len 25 --pred_start 10 --pred_end 14 --seed 42 --epochs 200 --patience 30 --batch_size 32 --lr 0.001 --weight_decay 0.0 --device auto --num_workers 0 --torch_num_threads 1 --resume
+2026-07-14 11:28:20 [WARNING]: \u203c\ufe0f saving_path not given. Model files and tensorboard file will not be saved.
+[34m
+████████ ██ ██�    ██� ██████�       ██████� ██████� ██████  ██ ██████� ██████�     ████�  ██
+   ██    ██ ████  ████ ██            ██      ██      ██   ██ ██ ██      ██         ██   ██ ██
+   ██    ██ ██ ████ ██ ████�   ████� ██████� ████�   ██████  ██ ████�   ██████�    ██████� ██
+   ██    ██ ██  ██  ██ ██                 ██ ██      ██   ██ ██ ██           ██    ██   ██ ██
+   ██    ██ ██      ██ ██████�       ██████� ██████� ██   ██ ██ ██████� ██████� ██ ██   ██ ██   
+ai4ts v0.0.3 - building AI for unified time-series analysis, https://time-series.ai [0m
+
+SAITS official PyPOTS model on cuda:0; params={'total': 133826, 'trainable': 133826}
+[SAITS] 001/200 train=0.55070555 val=0.034288678 best=0.034288678@1 patience=30
+[SAITS] 002/200 train=0.37418723 val=0.029670964 best=0.029670964@2 patience=30
+[SAITS] 003/200 train=0.34163028 val=0.025870589 best=0.025870589@3 patience=30
+[SAITS] 004/200 train=0.30501021 val=0.028273484 best=0.025870589@3 patience=29
+[SAITS] 005/200 train=0.20993375 val=0.022827815 best=0.022827815@5 patience=30
+[SAITS] 006/200 train=0.18961316 val=0.020221316 best=0.020221316@6 patience=30
+[SAITS] 007/200 train=0.18090781 val=0.019444142 best=0.019444142@7 patience=30
+[SAITS] 008/200 train=0.17455794 val=0.021006769 best=0.019444142@7 patience=29
+[SAITS] 009/200 train=0.16807583 val=0.021399745 best=0.019444142@7 patience=28
+[SAITS] 010/200 train=0.16530551 val=0.019374755 best=0.019374755@10 patience=30
+[SAITS] 011/200 train=0.16184067 val=0.020072959 best=0.019374755@10 patience=29
+[SAITS] 012/200 train=0.15817577 val=0.019639186 best=0.019374755@10 patience=28
+[SAITS] 013/200 train=0.15501785 val=0.021386503 best=0.019374755@10 patience=27
+[SAITS] 014/200 train=0.15275481 val=0.016322442 best=0.016322442@14 patience=30
+[SAITS] 015/200 train=0.14992707 val=0.01901871 best=0.016322442@14 patience=29
+[SAITS] 016/200 train=0.14749633 val=0.018680872 best=0.016322442@14 patience=28
+[SAITS] 017/200 train=0.14443918 val=0.016297913 best=0.016297913@17 patience=30
+[SAITS] 018/200 train=0.14288531 val=0.018366803 best=0.016297913@17 patience=29
+[SAITS] 019/200 train=0.14058621 val=0.01662597 best=0.016297913@17 patience=28
+[SAITS] 020/200 train=0.13893789 val=0.017230733 best=0.016297913@17 patience=27
+[SAITS] 021/200 train=0.13798617 val=0.017454296 best=0.016297913@17 patience=26
+[SAITS] 022/200 train=0.13479499 val=0.016370305 best=0.016297913@17 patience=25
+[SAITS] 023/200 train=0.13361304 val=0.015634527 best=0.015634527@23 patience=30
+[SAITS] 024/200 train=0.13092558 val=0.016229825 best=0.015634527@23 patience=29
+[SAITS] 025/200 train=0.13008091 val=0.015798364 best=0.015634527@23 patience=28
+[SAITS] 026/200 train=0.1283546 val=0.01719638 best=0.015634527@23 patience=27
+[SAITS] 027/200 train=0.12737242 val=0.015733046 best=0.015634527@23 patience=26
+[SAITS] 028/200 train=0.1264991 val=0.015937059 best=0.015634527@23 patience=25
+[SAITS] 029/200 train=0.12493148 val=0.018158667 best=0.015634527@23 patience=24
+[SAITS] 030/200 train=0.12360248 val=0.014939124 best=0.014939124@30 patience=30
+[SAITS] 031/200 train=0.12132886 val=0.015848914 best=0.014939124@30 patience=29
+[SAITS] 032/200 train=0.12131425 val=0.015027309 best=0.014939124@30 patience=28
+[SAITS] 033/200 train=0.11969647 val=0.016179585 best=0.014939124@30 patience=27
+[SAITS] 034/200 train=0.11936298 val=0.015988672 best=0.014939124@30 patience=26
+[SAITS] 035/200 train=0.11804706 val=0.014871872 best=0.014871872@35 patience=30
+[SAITS] 036/200 train=0.1166417 val=0.014754518 best=0.014754518@36 patience=30
+[SAITS] 037/200 train=0.11583598 val=0.015934487 best=0.014754518@36 patience=29
+[SAITS] 038/200 train=0.11472113 val=0.015102834 best=0.014754518@36 patience=28
+[SAITS] 039/200 train=0.11454671 val=0.015392823 best=0.014754518@36 patience=27
+[SAITS] 040/200 train=0.11331433 val=0.015995034 best=0.014754518@36 patience=26
+[SAITS] 041/200 train=0.11262059 val=0.01566785 best=0.014754518@36 patience=25
+[SAITS] 042/200 train=0.11236091 val=0.015192575 best=0.014754518@36 patience=24
+[SAITS] 043/200 train=0.11267003 val=0.015131044 best=0.014754518@36 patience=23
+[SAITS] 044/200 train=0.11139733 val=0.016373439 best=0.014754518@36 patience=22
+[SAITS] 045/200 train=0.11055348 val=0.015324883 best=0.014754518@36 patience=21
+[SAITS] 046/200 train=0.10891045 val=0.01532723 best=0.014754518@36 patience=20
+[SAITS] 047/200 train=0.10805644 val=0.01420363 best=0.01420363@47 patience=30
+[SAITS] 048/200 train=0.10904366 val=0.014288011 best=0.01420363@47 patience=29
+[SAITS] 049/200 train=0.10799064 val=0.015642651 best=0.01420363@47 patience=28
+[SAITS] 050/200 train=0.10682898 val=0.014883426 best=0.01420363@47 patience=27
+[SAITS] 051/200 train=0.10650474 val=0.014601742 best=0.01420363@47 patience=26
+[SAITS] 052/200 train=0.10623057 val=0.013943843 best=0.013943843@52 patience=30
+[SAITS] 053/200 train=0.10535513 val=0.015126728 best=0.013943843@52 patience=29
+[SAITS] 054/200 train=0.10449464 val=0.016314175 best=0.013943843@52 patience=28
+[SAITS] 055/200 train=0.1046171 val=0.014642338 best=0.013943843@52 patience=27
+[SAITS] 056/200 train=0.10351702 val=0.014599508 best=0.013943843@52 patience=26
+[SAITS] 057/200 train=0.10396773 val=0.015614494 best=0.013943843@52 patience=25
+[SAITS] 058/200 train=0.10295035 val=0.014568331 best=0.013943843@52 patience=24
+[SAITS] 059/200 train=0.10241099 val=0.01529489 best=0.013943843@52 patience=23
+[SAITS] 060/200 train=0.10195524 val=0.014246073 best=0.013943843@52 patience=22
+[SAITS] 061/200 train=0.10199125 val=0.014642819 best=0.013943843@52 patience=21
+[SAITS] 062/200 train=0.10161075 val=0.014439575 best=0.013943843@52 patience=20
+[SAITS] 063/200 train=0.10073935 val=0.015283284 best=0.013943843@52 patience=19
+[SAITS] 064/200 train=0.10080034 val=0.014588723 best=0.013943843@52 patience=18
+[SAITS] 065/200 train=0.10069262 val=0.014688073 best=0.013943843@52 patience=17
+[SAITS] 066/200 train=0.099523304 val=0.015672341 best=0.013943843@52 patience=16
+[SAITS] 067/200 train=0.099662342 val=0.014761281 best=0.013943843@52 patience=15
+[SAITS] 068/200 train=0.099850016 val=0.015515273 best=0.013943843@52 patience=14
+[SAITS] 069/200 train=0.099209131 val=0.01409434 best=0.013943843@52 patience=13
+[SAITS] 070/200 train=0.098993773 val=0.015759313 best=0.013943843@52 patience=12
+[SAITS] 071/200 train=0.097779575 val=0.015485864 best=0.013943843@52 patience=11
+[SAITS] 072/200 train=0.098609091 val=0.014790259 best=0.013943843@52 patience=10
+[SAITS] 073/200 train=0.098081144 val=0.015420047 best=0.013943843@52 patience=9
+[SAITS] 074/200 train=0.097861991 val=0.015500279 best=0.013943843@52 patience=8
+[SAITS] 075/200 train=0.097881143 val=0.015494801 best=0.013943843@52 patience=7
+[SAITS] 076/200 train=0.097238231 val=0.014406591 best=0.013943843@52 patience=6
+[SAITS] 077/200 train=0.096804001 val=0.014681229 best=0.013943843@52 patience=5
+[SAITS] 078/200 train=0.097182459 val=0.014603052 best=0.013943843@52 patience=4
+[SAITS] 079/200 train=0.09676048 val=0.015406848 best=0.013943843@52 patience=3
+[SAITS] 080/200 train=0.095838741 val=0.015453162 best=0.013943843@52 patience=2
+[SAITS] 081/200 train=0.095825814 val=0.01542275 best=0.013943843@52 patience=1
+[SAITS] 082/200 train=0.096292391 val=0.015580993 best=0.013943843@52 patience=0
+[SAITS] early stopping at epoch 82; best epoch 52
+Completed SAITS: E:\FlowField_TrajImpute\compares\first_batch_results\indoor_mid5\saits\seed_42
+test_mse: 0.014888425591307585
+test_mae: 0.07345590586341684
+test_rmse: 0.1220181363212354
+test_ade: 0.1207087651009642
+test_fde: 0.10650905403178924
+loss_diff: 0.012148785597762595
+loss_total: 0.052831257082792266
+
+
+====================================================================================================
+2026-07-15 10:18:55
+C:\Users\26552\AppData\Local\Programs\Python\Python312\python.exe E:\FlowField_TrajImpute\compares\trajectory_first_batch_baselines\run_saits.py --train_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_train_data.pkl --val_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_val_data.pkl --test_masked_pkl E:\FlowField_TrajImpute\Data\Traj_mid5\Norm_Masked_test_data.pkl --out_dir E:\FlowField_TrajImpute\compares\first_batch_results\indoor_mid5\saits\seed_42 --seq_len 25 --pred_start 10 --pred_end 14 --seed 42 --epochs 200 --patience 30 --batch_size 32 --lr 0.001 --weight_decay 0.0 --device auto --num_workers 0 --torch_num_threads 1 --resume
+[SKIP] completed: E:\FlowField_TrajImpute\compares\first_batch_results\indoor_mid5\saits\seed_42

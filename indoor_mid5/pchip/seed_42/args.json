@@ -1,0 +1,13 @@
+{
+  "train_masked_pkl": "E:\\FlowField_TrajImpute\\Data\\Traj_mid5\\Norm_Masked_train_data.pkl",
+  "val_masked_pkl": "E:\\FlowField_TrajImpute\\Data\\Traj_mid5\\Norm_Masked_val_data.pkl",
+  "test_masked_pkl": "E:\\FlowField_TrajImpute\\Data\\Traj_mid5\\Norm_Masked_test_data.pkl",
+  "out_dir": "E:\\FlowField_TrajImpute\\compares\\first_batch_results\\indoor_mid5\\pchip\\seed_42",
+  "seq_len": 25,
+  "pred_start": 10,
+  "pred_end": 14,
+  "seed": 42,
+  "lambda_mae": 0.5,
+  "lambda_diff": 0.1,
+  "force": false
+}
