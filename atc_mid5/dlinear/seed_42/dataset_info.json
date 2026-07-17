@@ -1,0 +1,23 @@
+{
+  "source": {
+    "path": "E:\\FlowField_TrajImpute\\Data\\dataset_step10px_win25_mid5_stride5\\Data\\Traj_mid5\\Norm_Masked_test_data.pkl",
+    "size_bytes": 1340013,
+    "mtime": 1780560264.020763,
+    "sha256_first_last_1mb": "542686cc44fe125ca6e31d96c98104bbd69b89eb2e4396e6693186ee3462396d"
+  },
+  "num_samples": 679,
+  "skipped_samples": 0,
+  "shape_X": [
+    679,
+    25,
+    2
+  ],
+  "shape_X_ori": [
+    679,
+    25,
+    2
+  ],
+  "seq_len": 25,
+  "pred_start": 10,
+  "pred_end": 14
+}

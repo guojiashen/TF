@@ -1,0 +1,23 @@
+{
+  "source": {
+    "path": "E:\\FlowField_TrajImpute\\Edinburgh\\Data\\Edinburgh_Curved\\Traj_mid5\\Norm_Masked_test_data.pkl",
+    "size_bytes": 2097198,
+    "mtime": 1783332091.7436705,
+    "sha256_first_last_1mb": "8c3b7304aab62c0c8f9613e2ff5c8a0567341a7354fb22e268cb4e1c065d0bc8"
+  },
+  "num_samples": 805,
+  "skipped_samples": 0,
+  "shape_X": [
+    805,
+    25,
+    2
+  ],
+  "shape_X_ori": [
+    805,
+    25,
+    2
+  ],
+  "seq_len": 25,
+  "pred_start": 10,
+  "pred_end": 14
+}

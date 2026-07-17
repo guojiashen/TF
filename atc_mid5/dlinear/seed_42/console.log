@@ -1,0 +1,228 @@
+
+
+====================================================================================================
+2026-07-14 17:03:04
+C:\Users\26552\AppData\Local\Programs\Python\Python312\python.exe E:\FlowField_TrajImpute\compares\trajectory_first_batch_baselines\run_dlinear.py --train_masked_pkl E:\FlowField_TrajImpute\Data\dataset_step10px_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_train_data.pkl --val_masked_pkl E:\FlowField_TrajImpute\Data\dataset_step10px_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_val_data.pkl --test_masked_pkl E:\FlowField_TrajImpute\Data\dataset_step10px_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_test_data.pkl --out_dir E:\FlowField_TrajImpute\compares\first_batch_results\atc_mid5\dlinear\seed_42 --seq_len 25 --pred_start 10 --pred_end 14 --seed 42 --epochs 200 --patience 30 --batch_size 32 --lr 0.001 --weight_decay 0.0 --device auto --num_workers 0 --torch_num_threads 1 --resume
+2026-07-14 17:03:23 [WARNING]: \u203c\ufe0f saving_path not given. Model files and tensorboard file will not be saved.
+[34m
+████████ ██ ██�    ██� ██████�       ██████� ██████� ██████  ██ ██████� ██████�     ████�  ██
+   ██    ██ ████  ████ ██            ██      ██      ██   ██ ██ ██      ██         ██   ██ ██
+   ██    ██ ██ ████ ██ ████�   ████� ██████� ████�   ██████  ██ ████�   ██████�    ██████� ██
+   ██    ██ ██  ██  ██ ██                 ██ ██      ██   ██ ██ ██           ██    ██   ██ ██
+   ██    ██ ██      ██ ██████�       ██████� ██████� ██   ██ ██ ██████� ██████� ██ ██   ██ ██   
+ai4ts v0.0.3 - building AI for unified time-series analysis, https://time-series.ai [0m
+
+DLinear official PyPOTS model on cuda:0; params={'total': 2600, 'trainable': 2600}
+[DLinear] 001/200 train=0.24898181 val=0.0067587327 best=0.0067587327@1 patience=30
+[DLinear] 002/200 train=0.062062148 val=0.0026297935 best=0.0026297935@2 patience=30
+[DLinear] 003/200 train=0.048289329 val=0.0018528357 best=0.0018528357@3 patience=30
+[DLinear] 004/200 train=0.04303739 val=0.0014023583 best=0.0014023583@4 patience=30
+[DLinear] 005/200 train=0.03784536 val=0.0011677647 best=0.0011677647@5 patience=30
+[DLinear] 006/200 train=0.034460425 val=0.00097565623 best=0.00097565623@6 patience=30
+[DLinear] 007/200 train=0.031182251 val=0.00077970426 best=0.00077970426@7 patience=30
+[DLinear] 008/200 train=0.028788906 val=0.0006877419 best=0.0006877419@8 patience=30
+[DLinear] 009/200 train=0.026242882 val=0.00065091164 best=0.00065091164@9 patience=30
+[DLinear] 010/200 train=0.02523888 val=0.00054430647 best=0.00054430647@10 patience=30
+[DLinear] 011/200 train=0.023508777 val=0.00048779926 best=0.00048779926@11 patience=30
+[DLinear] 012/200 train=0.022180793 val=0.00044514833 best=0.00044514833@12 patience=30
+[DLinear] 013/200 train=0.021010251 val=0.00044144271 best=0.00044144271@13 patience=30
+[DLinear] 014/200 train=0.020316884 val=0.00040117286 best=0.00040117286@14 patience=30
+[DLinear] 015/200 train=0.019414513 val=0.00039109573 best=0.00039109573@15 patience=30
+[DLinear] 016/200 train=0.01873673 val=0.00037798536 best=0.00037798536@16 patience=30
+[DLinear] 017/200 train=0.018219355 val=0.00037497443 best=0.00037497443@17 patience=30
+[DLinear] 018/200 train=0.01747403 val=0.00035136901 best=0.00035136901@18 patience=30
+[DLinear] 019/200 train=0.017103376 val=0.00033976129 best=0.00033976129@19 patience=30
+[DLinear] 020/200 train=0.016364285 val=0.00036295544 best=0.00033976129@19 patience=29
+[DLinear] 021/200 train=0.01613445 val=0.00032753854 best=0.00032753854@21 patience=30
+[DLinear] 022/200 train=0.015648013 val=0.00031217379 best=0.00031217379@22 patience=30
+[DLinear] 023/200 train=0.01567353 val=0.00033190005 best=0.00031217379@22 patience=29
+[DLinear] 024/200 train=0.014739674 val=0.00028638926 best=0.00028638926@24 patience=30
+[DLinear] 025/200 train=0.014429414 val=0.00034108823 best=0.00028638926@24 patience=29
+[DLinear] 026/200 train=0.014542267 val=0.00035798392 best=0.00028638926@24 patience=28
+[DLinear] 027/200 train=0.014249944 val=0.00033074813 best=0.00028638926@24 patience=27
+[DLinear] 028/200 train=0.014138896 val=0.00028460945 best=0.00028460945@28 patience=30
+[DLinear] 029/200 train=0.013374521 val=0.00027044615 best=0.00027044615@29 patience=30
+[DLinear] 030/200 train=0.013411527 val=0.00026442246 best=0.00026442246@30 patience=30
+[DLinear] 031/200 train=0.013129331 val=0.00024831155 best=0.00024831155@31 patience=30
+[DLinear] 032/200 train=0.012973699 val=0.000274601 best=0.00024831155@31 patience=29
+[DLinear] 033/200 train=0.012855543 val=0.00024828489 best=0.00024828489@33 patience=30
+[DLinear] 034/200 train=0.012742024 val=0.00024220809 best=0.00024220809@34 patience=30
+[DLinear] 035/200 train=0.012496405 val=0.00024297824 best=0.00024220809@34 patience=29
+[DLinear] 036/200 train=0.012349379 val=0.00023419426 best=0.00023419426@36 patience=30
+[DLinear] 037/200 train=0.012182147 val=0.00025585267 best=0.00023419426@36 patience=29
+[DLinear] 038/200 train=0.012369765 val=0.00025416253 best=0.00023419426@36 patience=28
+[DLinear] 039/200 train=0.012405061 val=0.00021774929 best=0.00021774929@39 patience=30
+[DLinear] 040/200 train=0.011996585 val=0.0002311503 best=0.00021774929@39 patience=29
+[DLinear] 041/200 train=0.011867611 val=0.00021553866 best=0.00021553866@41 patience=30
+[DLinear] 042/200 train=0.011660286 val=0.00020902927 best=0.00020902927@42 patience=30
+[DLinear] 043/200 train=0.011921243 val=0.00023720458 best=0.00020902927@42 patience=29
+[DLinear] 044/200 train=0.011933104 val=0.00020989681 best=0.00020902927@42 patience=28
+[DLinear] 045/200 train=0.011566773 val=0.0002184922 best=0.00020902927@42 patience=27
+[DLinear] 046/200 train=0.011525708 val=0.00020890202 best=0.00020890202@46 patience=30
+[DLinear] 047/200 train=0.011447786 val=0.0002214279 best=0.00020890202@46 patience=29
+[DLinear] 048/200 train=0.011374604 val=0.00023245269 best=0.00020890202@46 patience=28
+[DLinear] 049/200 train=0.011475789 val=0.00025153805 best=0.00020890202@46 patience=27
+[DLinear] 050/200 train=0.011736512 val=0.00020463661 best=0.00020463661@50 patience=30
+[DLinear] 051/200 train=0.011229346 val=0.00021178521 best=0.00020463661@50 patience=29
+[DLinear] 052/200 train=0.011165262 val=0.00018892124 best=0.00018892124@52 patience=30
+[DLinear] 053/200 train=0.011283906 val=0.00020617443 best=0.00018892124@52 patience=29
+[DLinear] 054/200 train=0.011160362 val=0.0001821949 best=0.0001821949@54 patience=30
+[DLinear] 055/200 train=0.010905537 val=0.00021811526 best=0.0001821949@54 patience=29
+[DLinear] 056/200 train=0.011303722 val=0.0001842502 best=0.0001821949@54 patience=28
+[DLinear] 057/200 train=0.01088938 val=0.00021598609 best=0.0001821949@54 patience=27
+[DLinear] 058/200 train=0.010955753 val=0.00022354565 best=0.0001821949@54 patience=26
+[DLinear] 059/200 train=0.011142003 val=0.00019625585 best=0.0001821949@54 patience=25
+[DLinear] 060/200 train=0.010720857 val=0.00019345135 best=0.0001821949@54 patience=24
+[DLinear] 061/200 train=0.010816295 val=0.00019493215 best=0.0001821949@54 patience=23
+[DLinear] 062/200 train=0.010731397 val=0.00021179043 best=0.0001821949@54 patience=22
+[DLinear] 063/200 train=0.010924158 val=0.00020269509 best=0.0001821949@54 patience=21
+[DLinear] 064/200 train=0.010815061 val=0.00021042052 best=0.0001821949@54 patience=20
+[DLinear] 065/200 train=0.010587758 val=0.00017352351 best=0.00017352351@65 patience=30
+[DLinear] 066/200 train=0.010538991 val=0.00018063149 best=0.00017352351@65 patience=29
+[DLinear] 067/200 train=0.010702398 val=0.00023438403 best=0.00017352351@65 patience=28
+[DLinear] 068/200 train=0.010858223 val=0.00017854755 best=0.00017352351@65 patience=27
+[DLinear] 069/200 train=0.010671341 val=0.0001946568 best=0.00017352351@65 patience=26
+[DLinear] 070/200 train=0.010594467 val=0.0001894018 best=0.00017352351@65 patience=25
+[DLinear] 071/200 train=0.010509245 val=0.0001773643 best=0.00017352351@65 patience=24
+[DLinear] 072/200 train=0.010599493 val=0.0002030858 best=0.00017352351@65 patience=23
+[DLinear] 073/200 train=0.010733895 val=0.00019025604 best=0.00017352351@65 patience=22
+[DLinear] 074/200 train=0.01061038 val=0.00020856869 best=0.00017352351@65 patience=21
+[DLinear] 075/200 train=0.010792513 val=0.00019052953 best=0.00017352351@65 patience=20
+[DLinear] 076/200 train=0.010588343 val=0.00019001546 best=0.00017352351@65 patience=19
+[DLinear] 077/200 train=0.01057049 val=0.00017021918 best=0.00017021918@77 patience=30
+[DLinear] 078/200 train=0.010600586 val=0.00020763155 best=0.00017021918@77 patience=29
+[DLinear] 079/200 train=0.01031596 val=0.00016384964 best=0.00016384964@79 patience=30
+[DLinear] 080/200 train=0.010403756 val=0.0001903855 best=0.00016384964@79 patience=29
+[DLinear] 081/200 train=0.010436897 val=0.00019715517 best=0.00016384964@79 patience=28
+[DLinear] 082/200 train=0.010521342 val=0.00019514743 best=0.00016384964@79 patience=27
+[DLinear] 083/200 train=0.010655568 val=0.00018527646 best=0.00016384964@79 patience=26
+[DLinear] 084/200 train=0.010614972 val=0.00019038478 best=0.00016384964@79 patience=25
+[DLinear] 085/200 train=0.010362469 val=0.00017958517 best=0.00016384964@79 patience=24
+[DLinear] 086/200 train=0.010365139 val=0.00017078079 best=0.00016384964@79 patience=23
+[DLinear] 087/200 train=0.010516652 val=0.0001712439 best=0.00016384964@79 patience=22
+[DLinear] 088/200 train=0.010470617 val=0.00016358905 best=0.00016358905@88 patience=30
+[DLinear] 089/200 train=0.010546095 val=0.00017534061 best=0.00016358905@88 patience=29
+[DLinear] 090/200 train=0.010651842 val=0.00017648175 best=0.00016358905@88 patience=28
+[DLinear] 091/200 train=0.01030913 val=0.00018504273 best=0.00016358905@88 patience=27
+[DLinear] 092/200 train=0.01029696 val=0.00017533817 best=0.00016358905@88 patience=26
+[DLinear] 093/200 train=0.010450165 val=0.00017205238 best=0.00016358905@88 patience=25
+[DLinear] 094/200 train=0.010274975 val=0.0001930747 best=0.00016358905@88 patience=24
+[DLinear] 095/200 train=0.010580027 val=0.00017454281 best=0.00016358905@88 patience=23
+[DLinear] 096/200 train=0.010317454 val=0.00018242525 best=0.00016358905@88 patience=22
+[DLinear] 097/200 train=0.010371323 val=0.00020919266 best=0.00016358905@88 patience=21
+[DLinear] 098/200 train=0.010640833 val=0.00016620016 best=0.00016358905@88 patience=20
+[DLinear] 099/200 train=0.010337565 val=0.00017670746 best=0.00016358905@88 patience=19
+[DLinear] 100/200 train=0.010353251 val=0.00022936235 best=0.00016358905@88 patience=18
+[DLinear] 101/200 train=0.010492979 val=0.00017542286 best=0.00016358905@88 patience=17
+[DLinear] 102/200 train=0.010173309 val=0.00019311151 best=0.00016358905@88 patience=16
+[DLinear] 103/200 train=0.010481578 val=0.00016634869 best=0.00016358905@88 patience=15
+[DLinear] 104/200 train=0.010131567 val=0.00016399698 best=0.00016358905@88 patience=14
+[DLinear] 105/200 train=0.010170886 val=0.00019944239 best=0.00016358905@88 patience=13
+[DLinear] 106/200 train=0.01069612 val=0.00016274345 best=0.00016274345@106 patience=30
+[DLinear] 107/200 train=0.010209644 val=0.00019554414 best=0.00016274345@106 patience=29
+[DLinear] 108/200 train=0.010418483 val=0.00019028257 best=0.00016274345@106 patience=28
+[DLinear] 109/200 train=0.010353711 val=0.00021260413 best=0.00016274345@106 patience=27
+[DLinear] 110/200 train=0.010466149 val=0.00019913248 best=0.00016274345@106 patience=26
+[DLinear] 111/200 train=0.010345034 val=0.00017304675 best=0.00016274345@106 patience=25
+[DLinear] 112/200 train=0.010191534 val=0.00016745055 best=0.00016274345@106 patience=24
+[DLinear] 113/200 train=0.010101716 val=0.00017640637 best=0.00016274345@106 patience=23
+[DLinear] 114/200 train=0.010445451 val=0.00019140744 best=0.00016274345@106 patience=22
+[DLinear] 115/200 train=0.010505488 val=0.00018097055 best=0.00016274345@106 patience=21
+[DLinear] 116/200 train=0.01024117 val=0.00016968559 best=0.00016274345@106 patience=20
+[DLinear] 117/200 train=0.010179325 val=0.00016669852 best=0.00016274345@106 patience=19
+[DLinear] 118/200 train=0.010324959 val=0.00016900713 best=0.00016274345@106 patience=18
+[DLinear] 119/200 train=0.010175748 val=0.00020196857 best=0.00016274345@106 patience=17
+[DLinear] 120/200 train=0.01047576 val=0.00018054031 best=0.00016274345@106 patience=16
+[DLinear] 121/200 train=0.010369113 val=0.0001628695 best=0.00016274345@106 patience=15
+[DLinear] 122/200 train=0.010164387 val=0.00016130822 best=0.00016130822@122 patience=30
+[DLinear] 123/200 train=0.01019858 val=0.00016230586 best=0.00016130822@122 patience=29
+[DLinear] 124/200 train=0.010263721 val=0.00017166045 best=0.00016130822@122 patience=28
+[DLinear] 125/200 train=0.010332893 val=0.000170827 best=0.00016130822@122 patience=27
+[DLinear] 126/200 train=0.010199859 val=0.00016639615 best=0.00016130822@122 patience=26
+[DLinear] 127/200 train=0.010264412 val=0.00017070129 best=0.00016130822@122 patience=25
+[DLinear] 128/200 train=0.010333727 val=0.00016179869 best=0.00016130822@122 patience=24
+[DLinear] 129/200 train=0.010236746 val=0.00016165782 best=0.00016130822@122 patience=23
+[DLinear] 130/200 train=0.010151286 val=0.0001615375 best=0.00016130822@122 patience=22
+[DLinear] 131/200 train=0.010250362 val=0.00018530075 best=0.00016130822@122 patience=21
+[DLinear] 132/200 train=0.010457165 val=0.00016204368 best=0.00016130822@122 patience=20
+[DLinear] 133/200 train=0.010092749 val=0.00017692068 best=0.00016130822@122 patience=19
+[DLinear] 134/200 train=0.010217253 val=0.00017793466 best=0.00016130822@122 patience=18
+[DLinear] 135/200 train=0.010319973 val=0.00021835239 best=0.00016130822@122 patience=17
+[DLinear] 136/200 train=0.010585115 val=0.0001992793 best=0.00016130822@122 patience=16
+[DLinear] 137/200 train=0.010394116 val=0.00017982097 best=0.00016130822@122 patience=15
+[DLinear] 138/200 train=0.01017175 val=0.00023935089 best=0.00016130822@122 patience=14
+[DLinear] 139/200 train=0.010423889 val=0.00018965709 best=0.00016130822@122 patience=13
+[DLinear] 140/200 train=0.010280805 val=0.00017211361 best=0.00016130822@122 patience=12
+[DLinear] 141/200 train=0.010087971 val=0.00017145493 best=0.00016130822@122 patience=11
+[DLinear] 142/200 train=0.010228696 val=0.00017019611 best=0.00016130822@122 patience=10
+[DLinear] 143/200 train=0.010261988 val=0.00015925885 best=0.00015925885@143 patience=30
+[DLinear] 144/200 train=0.010264485 val=0.00017196596 best=0.00015925885@143 patience=29
+[DLinear] 145/200 train=0.010293404 val=0.00016321628 best=0.00015925885@143 patience=28
+[DLinear] 146/200 train=0.010052545 val=0.00016114729 best=0.00015925885@143 patience=27
+[DLinear] 147/200 train=0.010242877 val=0.00016269708 best=0.00015925885@143 patience=26
+[DLinear] 148/200 train=0.010157786 val=0.00017741818 best=0.00015925885@143 patience=25
+[DLinear] 149/200 train=0.010282291 val=0.00016518543 best=0.00015925885@143 patience=24
+[DLinear] 150/200 train=0.010200356 val=0.00020698626 best=0.00015925885@143 patience=23
+[DLinear] 151/200 train=0.010506569 val=0.00017307415 best=0.00015925885@143 patience=22
+[DLinear] 152/200 train=0.010340916 val=0.00017008945 best=0.00015925885@143 patience=21
+[DLinear] 153/200 train=0.010326628 val=0.00016013909 best=0.00015925885@143 patience=20
+[DLinear] 154/200 train=0.010267431 val=0.00018852147 best=0.00015925885@143 patience=19
+[DLinear] 155/200 train=0.010445753 val=0.00022112649 best=0.00015925885@143 patience=18
+[DLinear] 156/200 train=0.010563841 val=0.00015798139 best=0.00015798139@156 patience=30
+[DLinear] 157/200 train=0.010094752 val=0.00017216125 best=0.00015798139@156 patience=29
+[DLinear] 158/200 train=0.010262723 val=0.00020663412 best=0.00015798139@156 patience=28
+[DLinear] 159/200 train=0.010340316 val=0.00018417991 best=0.00015798139@156 patience=27
+[DLinear] 160/200 train=0.01022252 val=0.00015906303 best=0.00015798139@156 patience=26
+[DLinear] 161/200 train=0.010188156 val=0.00015662249 best=0.00015662249@161 patience=30
+[DLinear] 162/200 train=0.0099768389 val=0.00016946389 best=0.00015662249@161 patience=29
+[DLinear] 163/200 train=0.010214041 val=0.00016209774 best=0.00015662249@161 patience=28
+[DLinear] 164/200 train=0.0099330792 val=0.00016043621 best=0.00015662249@161 patience=27
+[DLinear] 165/200 train=0.010071639 val=0.00015711842 best=0.00015662249@161 patience=26
+[DLinear] 166/200 train=0.010306468 val=0.00018629088 best=0.00015662249@161 patience=25
+[DLinear] 167/200 train=0.010259932 val=0.00016934618 best=0.00015662249@161 patience=24
+[DLinear] 168/200 train=0.010140071 val=0.00015135904 best=0.00015135904@168 patience=30
+[DLinear] 169/200 train=0.010252784 val=0.0001714266 best=0.00015135904@168 patience=29
+[DLinear] 170/200 train=0.01065047 val=0.000181106 best=0.00015135904@168 patience=28
+[DLinear] 171/200 train=0.010493242 val=0.00020682734 best=0.00015135904@168 patience=27
+[DLinear] 172/200 train=0.010358781 val=0.0001868453 best=0.00015135904@168 patience=26
+[DLinear] 173/200 train=0.010177148 val=0.00015945867 best=0.00015135904@168 patience=25
+[DLinear] 174/200 train=0.010239898 val=0.00017325507 best=0.00015135904@168 patience=24
+[DLinear] 175/200 train=0.010221239 val=0.00015760505 best=0.00015135904@168 patience=23
+[DLinear] 176/200 train=0.010139457 val=0.00017026011 best=0.00015135904@168 patience=22
+[DLinear] 177/200 train=0.010072208 val=0.0002320025 best=0.00015135904@168 patience=21
+[DLinear] 178/200 train=0.01029918 val=0.00016928375 best=0.00015135904@168 patience=20
+[DLinear] 179/200 train=0.010332271 val=0.00016129129 best=0.00015135904@168 patience=19
+[DLinear] 180/200 train=0.010173622 val=0.00019287594 best=0.00015135904@168 patience=18
+[DLinear] 181/200 train=0.010221543 val=0.00017606026 best=0.00015135904@168 patience=17
+[DLinear] 182/200 train=0.010074628 val=0.00016635218 best=0.00015135904@168 patience=16
+[DLinear] 183/200 train=0.010345521 val=0.00016499759 best=0.00015135904@168 patience=15
+[DLinear] 184/200 train=0.010163861 val=0.00017305101 best=0.00015135904@168 patience=14
+[DLinear] 185/200 train=0.010183712 val=0.00016535442 best=0.00015135904@168 patience=13
+[DLinear] 186/200 train=0.010134439 val=0.00017827645 best=0.00015135904@168 patience=12
+[DLinear] 187/200 train=0.010041639 val=0.00016656203 best=0.00015135904@168 patience=11
+[DLinear] 188/200 train=0.010072018 val=0.00017764812 best=0.00015135904@168 patience=10
+[DLinear] 189/200 train=0.010310454 val=0.00018148942 best=0.00015135904@168 patience=9
+[DLinear] 190/200 train=0.01033573 val=0.00017234116 best=0.00015135904@168 patience=8
+[DLinear] 191/200 train=0.010178276 val=0.00017645482 best=0.00015135904@168 patience=7
+[DLinear] 192/200 train=0.010026615 val=0.00017478322 best=0.00015135904@168 patience=6
+[DLinear] 193/200 train=0.010200069 val=0.00018633088 best=0.00015135904@168 patience=5
+[DLinear] 194/200 train=0.010340569 val=0.00020646779 best=0.00015135904@168 patience=4
+[DLinear] 195/200 train=0.010221779 val=0.00016959159 best=0.00015135904@168 patience=3
+[DLinear] 196/200 train=0.010331037 val=0.0001535986 best=0.00015135904@168 patience=2
+[DLinear] 197/200 train=0.010157375 val=0.00016859869 best=0.00015135904@168 patience=1
+[DLinear] 198/200 train=0.010285164 val=0.0002151739 best=0.00015135904@168 patience=0
+[DLinear] early stopping at epoch 198; best epoch 168
+Completed DLinear: E:\FlowField_TrajImpute\compares\first_batch_results\atc_mid5\dlinear\seed_42
+test_mse: 0.00015029726301972452
+test_mae: 0.008368191438442921
+test_rmse: 0.012259578419330924
+test_ade: 0.013493680461545653
+test_fde: 0.011304268478267307
+loss_diff: 8.454568518899086e-05
+loss_total: 0.004342847550760085
+
+
+====================================================================================================
+2026-07-15 16:31:09
+C:\Users\26552\AppData\Local\Programs\Python\Python312\python.exe E:\FlowField_TrajImpute\compares\trajectory_first_batch_baselines\run_dlinear.py --train_masked_pkl E:\FlowField_TrajImpute\Data\dataset_step10px_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_train_data.pkl --val_masked_pkl E:\FlowField_TrajImpute\Data\dataset_step10px_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_val_data.pkl --test_masked_pkl E:\FlowField_TrajImpute\Data\dataset_step10px_win25_mid5_stride5\Data\Traj_mid5\Norm_Masked_test_data.pkl --out_dir E:\FlowField_TrajImpute\compares\first_batch_results\atc_mid5\dlinear\seed_42 --seq_len 25 --pred_start 10 --pred_end 14 --seed 42 --epochs 200 --patience 30 --batch_size 32 --lr 0.001 --weight_decay 0.0 --device auto --num_workers 0 --torch_num_threads 1 --resume
+[SKIP] completed: E:\FlowField_TrajImpute\compares\first_batch_results\atc_mid5\dlinear\seed_42

@@ -1,0 +1,1 @@
+Set-Location "E:\FlowField_TrajImpute\compares\CSDI"; python .\exe_indoor_mid5.py --train_masked_pkl "..\..\Data\Traj_mid5\Norm_Masked_train_data.pkl" --val_masked_pkl "..\..\Data\Traj_mid5\Norm_Masked_val_data.pkl" --test_masked_pkl "..\..\Data\Traj_mid5\Norm_Masked_test_data.pkl" --out_dir ".\save\indoor_mid5_csdi" --device cuda:0 --epochs 200 --batch_size 64 --nsample 20
